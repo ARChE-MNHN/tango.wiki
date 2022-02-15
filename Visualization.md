@@ -7,6 +7,7 @@
 Source and pre-processed images can be visualized by right-clicking on the position :
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/openInputImg.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/hyperstack.png" height="500"/>
 </p>
 
 If _Open Input Images_ is selected, the source images will be displayed as a virtual hyperstack.
@@ -26,6 +27,11 @@ To do so:
 - Define the color for each channels in the _Configuration_ tab, parameter: _Detection Channel_ > _&lt;Channel&gt;_ > _Color_
 - Choose the menu command _Misc > Default Hyperstack Type > Image5D_
 - Open images the same way as normal hyperstacks
+
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/setChannelColor.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/image5d.png" height="500"/>
+</p>
 
 ## Interactive Images
 
@@ -52,6 +58,10 @@ In BACMMAN Kymographs are images in which frames are displayed next to each othe
 This is the natural way of displaying mother machine data (which can be seen as _1D_ data).
 To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyperstack_
 
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/kymograph.png" width="600"/>
+</p>
+
 ### Display Objects and tracks
 
 #### Display Interactive object class
@@ -63,9 +73,17 @@ To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyper
 
 If one object is selected, its attributes (index, parent, next linked object etc...) and associated measurements are displayed on right-click.
 
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/interactiveH.gif" height="600"/>
+</p>
+
 #### Display Selections
 
-Selections are subsets of an object class in a given dataset. See [this page](https://github.com/jeanollion/bacmman/wiki/Selections) for more details on how to create selections.
+Selections are subsets of an object class in a given dataset. See [this page](https://github.com/jeanollion/bacmman/wiki/Selections) for more details on selections.
 
-One can display selections on interactive images.
+To display a selection on an interactive images, right click on the selection and choose _Display Objects_
 The displayed selection will not be interactive itself (they will not disappear when clicking on the image for instance).
+
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/interactiveH_Sel.gif" height="600"/>
+</p>

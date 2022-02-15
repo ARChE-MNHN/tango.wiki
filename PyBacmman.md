@@ -1,4 +1,4 @@
-This page illustrate how to interact between python (statistical analysis) and BACMMAN (image analysis).
+This page illustrates how to interact between python (statistical analysis) and BACMMAN (image analysis).
 In particular it is very useful to generate subsets of objects of interest from python and visualize them in BACMMAN.
 
 ## Basic usage

@@ -1,7 +1,7 @@
-This tutorial explains how to:
-- create a dataset from one or several templates located on a github account
-- configure the dataset
-- process images
+This tutorial illustrates how to:
+- Create a dataset from one or several templates located on a github account
+- Configure the dataset
+- Process images
 
 # Install BACMMAN
 
@@ -16,7 +16,7 @@ Set the working directory where all data will be stored: right-click on working 
 
 ## Import template from Github
 
-From the menu: *Dataset* &gt; *Create dataset from github*:
+From the menu: *Dataset* > *Create dataset from github*:
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png" height="500"/>
 </p>
@@ -86,7 +86,7 @@ When closing the window you will be asked to save the configuration: select _Yes
 
 ## Import Images
 
-To import images use the menu command _Run &gt; Import/re-link image_
+To import images use the menu command _Run > Import/re-link image_
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/importImages.png" height="500"/>
 </p>
@@ -100,6 +100,7 @@ BACMMAN can also import images directly from a OMERO server. See [this page](htt
 Imported images can be visualized by right-clicking on the position :
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/openInputImg.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/hyperstack.png" height="500"/>
 </p>
 
 ## Run processing
