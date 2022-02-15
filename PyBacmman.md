@@ -354,17 +354,7 @@ ax.set_xlabel("Growth Rate")
 ax.set_title("Bacteria MutH Growth Rate")
 ```
 
-
-
-
-    Text(0.5, 1.0, 'Bacteria MutH Growth Rate')
-
-
-
-
-
 ![png](resources/PyBACMMAN_Basic_Selections/output_7_1.png)
-
 
 
 ## Import Selections from BACMMAN
@@ -535,8 +525,3 @@ saveAndOpenSelection(data_subset, dsName, 1, "long cells", address='127.0.0.1', 
 
 
 - If an error occurs, if can be a problem of communication between java and python. BACMMAN includes a python gateway that is able to listen to queries from python. In the menu Misc> Python Gateway you can set the adress, port and python port and they must match with those set as argument of the _saveAndOpenSelection_ function.
-
-
-```python
-
-```
