@@ -47,19 +47,7 @@ data
 
 
 <div>
-<style>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
 
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -466,6 +454,15 @@ selection
       <td>...</td>
       <td>...</td>
       <td>...</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>dataset1_0-50</td>
+      <td>0</td>
+      <td>1</td>
+      <td>5-0-2</td>
+      <td>5</td>
+      <td>bact</td>
     </tr>
     <tr>
       <th>24</th>
