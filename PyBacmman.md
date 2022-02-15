@@ -47,7 +47,7 @@ data
 
 
 <div>
-<style scoped>
+<style>
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
     }
@@ -400,19 +400,6 @@ selection
 
 
 <div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -472,175 +459,13 @@ selection
       <td>bact</td>
     </tr>
     <tr>
-      <th>5</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>4-0-0</td>
-      <td>4</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>6</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>4-0-3</td>
-      <td>4</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>7</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>4-0-2</td>
-      <td>4</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>8</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>0-0-1</td>
-      <td>0</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>9</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>0-0-0</td>
-      <td>0</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>10</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>3-0-2</td>
-      <td>3</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>11</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>3-0-1</td>
-      <td>3</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>12</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>3-0-0</td>
-      <td>3</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>13</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>3-0-3</td>
-      <td>3</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>14</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>2-0-4</td>
-      <td>2</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>15</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>2-0-1</td>
-      <td>2</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>16</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>2-0-0</td>
-      <td>2</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>17</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>2-0-3</td>
-      <td>2</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>18</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>2-0-2</td>
-      <td>2</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>19</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>1-0-0</td>
-      <td>1</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>20</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>5-0-0</td>
-      <td>5</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>21</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>1-0-4</td>
-      <td>1</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>22</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>5-0-1</td>
-      <td>5</td>
-      <td>bact</td>
-    </tr>
-    <tr>
-      <th>23</th>
-      <td>dataset1_0-50</td>
-      <td>0</td>
-      <td>1</td>
-      <td>5-0-2</td>
-      <td>5</td>
-      <td>bact</td>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+      <td>...</td>
+      <td>...</td>
+      <td>...</td>
+      <td>...</td>
     </tr>
     <tr>
       <th>24</th>
