@@ -8,20 +8,25 @@ This tutorial explains how to:
 Refer to [this page](https://github.com/jeanollion/bacmman/wiki/Installation) to install BACMMAN
 
 Set the working directory where all data will be stored: right-click on working directory.
-![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/workingDir.png).
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/workingDir.png" height="500"/>
+</p>
 
 # Create and configure a Dataset
 
 ## Import template from Github
 From the menu: *Dataset* > *Create dataset from github*:
-![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png).
-
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png" height="500"/>
+</p>
 This will open a configuration library stored on github.
 You can store and retrieve configuration or parts of configuration.
 See [this page](https://github.com/jeanollion/bacmman/wiki/Edit-and-manage-configuration-with-Github) for more information.
 
 Enter *ARChE-MNHN* as username, select the following Configuration template and click OK.
-![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/selectConfig.png).
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/selectConfig.png" height="500"/>
+</p>
 Enter a name for the dataset. A folder will be created in the working directory. You can also enter a relative path, which allows to organize several dataset withing the working directory.
 ![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSName.png).
 
@@ -30,7 +35,9 @@ This template defines the format of input images (in this case one file containi
 You can edit the detection channels in the configuration tab.
 In this tab, all parameters are organized in a tree-like structure. Unfold a parameter to display its sub-parameters. Right click on a parameter to edit it.
 For instance, to change the name of a detection channel:
-![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/renameDetectionChannel.png).
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/renameDetectionChannel.png" height="500"/>
+</p>
 You can also remove or add detection channel.
 
 ## Object Classes
@@ -52,12 +59,14 @@ Add an object class and rename it:
 </p>
 Set the associated detection channel and the parent object class (in this case the Nuclei object class)
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetDetectionChannel.png" height="200"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetDetectionChannel.png" height="500"/>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetParent.png" height="500"/>
 </p>
 
 We will import the processing pipeline from the configuration library. Open the configuration library:
-![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliImportConfigGithub.png)
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliImportConfigGithub.png" height="500"/>
+</p>
 
 From the configuration library, it is possible to import whole configuration template, but also only parts of it, either pre-processing or processing pipelines (in this tutorial we do not use pre-processing).
 - In the *Step* panel select *Processing*
