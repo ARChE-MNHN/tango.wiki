@@ -1,10 +1,30 @@
+_this page is under construction_
 
 # Extract Colocalization Data
 
-In order to analyse
+In order to visualize colocalization of two signals within the nucleus space, we we will extract the signal values for each nuceli to be inspected.
 
-[Create a Selection](https://github.com/jeanollion/bacmman/wiki/Selections) of the nuclei you want to extract colocalization data from.
+The first step is to [create a Selection](https://github.com/jeanollion/bacmman/wiki/Selections) of the nuclei you want to extract colocalization data from.
 
+Then we will extract the data into a hdf5 file.
+To do so, right click in the _Tasks to execute_ panel of the _Dataset_ tab and choose _Add new dataset extraction task_
+
+![](resources/extract_coloc1.png)
+
+Set up the extraction task as follow:
+- select the previousy created selection
+- set the output file
+- choose the feature : ColocalizationData and
+- set up the channels to be extracted (choose object classes associated to these channels). Note that you can extract more than two channels.
+- Set the object class: Nucleus
+![](resources/extract_coloc2.png)
+
+Click ok, the corresponding task will appear in the _Tasks to execute_ panel.
+Right-click and choose _Run All Tasks_
+
+![](resources/extract_coloc3.png)
+
+This will extract the colocalization data in the selected output file.
 This file contains one dataset per nucleus.
 The path of the dataset is `selection-name`/`dataset-name`/`position-name`/`feature-name`/`nucleus-name`, where
 - `feature-name` is by default `ColocalizationData`
