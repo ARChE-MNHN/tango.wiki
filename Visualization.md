@@ -29,7 +29,7 @@ To do so:
 - Open images the same way as normal hyperstacks
 
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/setChannelColor.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/setChannelColor.png" height="400"/>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/image5d.png" height="500"/>
 </p>
 
@@ -59,7 +59,7 @@ This is the natural way of displaying mother machine data (which can be seen as 
 To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyperstack_
 
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/kymograph.png" width="600"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/kymograph.png" width="800"/>
 </p>
 
 ### Display Objects and tracks
@@ -70,8 +70,7 @@ To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyper
 - To display one or a subset of objects, select the rectangle (or freehand line) tool and click on the objects.
 - To display all tracks, select the interactive image you which to display objects on and use the shortcut _crtl + Q_.
 - To display a subset of tracks: press _S_ to switch to _track mode_, select the rectangle (or freehand line) tool and click on the objects.
-
-If one object is selected, its attributes (index, parent, next linked object etc...) and associated measurements are displayed on right-click.
+- If one object is selected, its attributes (index, parent, next linked object etc...) and associated measurements are displayed on right-click.
 
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/interactiveH.gif" height="600"/>
