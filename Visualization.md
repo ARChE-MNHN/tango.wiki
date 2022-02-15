@@ -1,0 +1,58 @@
+# Visualization
+
+## Source and Pre-Processed Images
+
+### Hyperstack
+
+Source and pre-processed images can be visualized by right-clicking on the position :
+<p>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/openInputImg.png" height="500"/>
+</p>
+
+If _Open Input Images_ is selected, the source images will be displayed as a virtual hyperstack.
+- _Virtual_ means that displayed planes are loaded when needed.
+- _Hyperstack_ means that planes are displayed as a multi-dimensional stack (Z, Time, Channels)
+- Channels are displayed in the order defined in the configuration
+
+If _Open Pre-Processed Images_ is selected, the pre-processed images will be displayed, the same way as source images.
+- If there are pre-processing transformations defined for the selected position and that pre-processing has not beed performed, the command will be disabled.
+- If there are no pre-processing transformations defined for the selected position, source images will be displayed.
+
+### Image 5D (Color overlay)
+
+Instead of displaying images as a classical hyperstack, they can be displayed using the Image5D plugin.
+This allows to display a _composite_ image in which each channel is associated to a color
+To do so:
+- Define the color for each channels in the _Configuration_ tab, parameter: _Detection Channel_ > _<Channel>_ > _Color_
+- Choose the menu command _Misc > Default Hyperstack Type > Image5D_
+- Open images the same way as normal hyperstacks
+
+## Interactive Images
+
+- Interactive images are images on which segmented objects and tracks can be displayed as ROI (region-of-interest) in an interactive way.
+- It is highly recommended to use shortcuts.
+ - Note that in this document, shortcuts are given for the AZERTY preset.
+ - Preset can be selected in the menu _Help > Shortcut Preset_.
+ - A shortcut table can be displayed from the menu command _Help > Display Shortcut Table_.
+
+### Hyperstacks
+
+In the _Segmentation & Tracking Results_ panel of the _Data Browsing_ tab:
+Right-click on a position and choose _Open Hyperstack > <Object Class>_
+
+### Kymographs
+
+In BACMMAN Kymographs are images in which frames are displayed next to each other.
+This is the natural way of displaying mother machine data (which can be seen as _1D_ data).
+To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyperstack_
+
+### Display Objects and tracks
+
+#### Display Interactive object class
+
+- To display all objects, select the interactive image you which to display objects on and use the shortcut _crtl + A_.
+- To display one or a subset of objects, select the rectangle (or freehand line) tool and click on the objects.
+- To display all tracks, select the interactive image you which to display objects on and use the shortcut _crtl + Q_.
+- To display a subset of tracks: press _S_ to swith to _track mode_, select the rectangle (or freehand line) tool and click on the objects.
+
+#### Display Selections

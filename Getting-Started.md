@@ -18,7 +18,7 @@ Set the working directory where all data will be stored: right-click on working 
 
 From the menu: *Dataset* &gt; *Create dataset from github*:
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png" height="200"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png" height="500"/>
 </p>
 
 This will open a configuration library stored on github.
@@ -27,7 +27,7 @@ See [this page](https://github.com/jeanollion/bacmman/wiki/Edit-and-manage-confi
 
 Enter *ARChE-MNHN* as username, select the following Configuration template and click OK.
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/selectConfig.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/selectConfig.png" height="250"/>
 </p>
 Enter a name for the dataset. A folder will be created in the working directory. You can also enter a relative path, which allows to organize several dataset withing the working directory.
 ![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSName.png).
@@ -60,7 +60,7 @@ Add an object class and rename it:
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliRename.png" height="500"/>
 </p>
 Set the associated detection channel and the parent object class (in this case the Nuclei object class)
-<p>
+<p>0
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetDetectionChannel.png" height="500"/>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetParent.png" height="500"/>
 </p>
@@ -97,7 +97,7 @@ Note that BACMMAN support several file organizations (single file, one file per 
 
 BACMMAN can also import images directly from a OMERO server. See [this page](https://github.com/jeanollion/bacmman/wiki/Omero) for more details.
 
-Imported images can be visualized by right-cliking on the position :
+Imported images can be visualized by right-clicking on the position :
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/openInputImg.png" height="500"/>
 </p>
@@ -113,3 +113,5 @@ In this case no pre-processing is set, so there is no need to run pre-processing
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/runTasks.png" height="500"/>
 </p>
+
+See [this page](Visualization) to visualize segmented objects and tracks on interactive images.
