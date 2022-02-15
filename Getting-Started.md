@@ -47,13 +47,13 @@ We will create a second object class associated to Nucleoli:
 
 Add an object class and rename it:
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliCreate.png" height="400"/>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliRename.png" height="400"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliCreate.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliRename.png" height="500"/>
 </p>
 Set the associated detection channel and the parent object class (in this case the Nuclei object class)
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetDetectionChannel.png" height="200"/>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetParent.png" height="200"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliSetParent.png" height="500"/>
 </p>
 
 We will import the processing pipeline from the configuration library. Open the configuration library:
@@ -65,14 +65,35 @@ From the configuration library, it is possible to import whole configuration tem
 - Select the local object class you want to import the processing pipleline to
 - Click on *Copy to local*
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibSet.png" height="400"/>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibCopy.png" height="400"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibSet.png" height="500"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibCopy.png" height="500"/>
 </p>
 
 When closing the window you will be asked to save the configuration -> select yes.
 
 # Import Images and Run Processing
 
+## Import Images
+
+To import images use the menu command _Run > Import/re-link image_
 ![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/importImages.png)
+
+For each imported position, one element will be displayed in the _Positions_ panel.
+
+Note that BACMMAN support several file organizations (single file, one file per channel or one file per channel and per frame), this can be configured in the _Configuration tab_ under the parameter _Import Method_ (see the hint of this parameter for more details)
+
+BACMMAN can also import images directly from a OMERO server. See [this page](https://github.com/jeanollion/bacmman/wiki/Omero) for more details.
+
+Imported images can be visualized by right-cliking on the position :
+
 ![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/openInputImg.png)
+
+## Run processing
+
+Image processing is performed in two main steps:
+1. Pre-Processing: a set of transformations is applied to raw images and the resulting images is saved locally in the folder Output/<Position>/pre-processed. This is useful for denoising, rotation, cropping etc.. Pre-processing can be adjusted from one position to the other. In a configuration, one defined a template, that is automatically copied to each position, and can then be modified on each position. This step is optional.
+2. Processing: segmentation (object detection) and tracking (matching between frames). This step is performed for each object class respecting their order. Segmentation and tracking result is saved in database files Output/&lt;Position&gt;/segmented_objects/objects_&lt;i&gt;.db (for the object class of index _i_)
+
+In this case no pre-processing is set, so there is no need to run pre-processing. If pre-processing is run, source images will be simply copied in the
+
 ![](https://www.github.com/ARChE-MNHN/tango/wiki/resources/runTasks.png)
