@@ -23,7 +23,7 @@ If _Open Pre-Processed Images_ is selected, the pre-processed images will be dis
 Instead of displaying images as a classical hyperstack, they can be displayed using the Image5D plugin.
 This allows to display a _composite_ image in which each channel is associated to a color
 To do so:
-- Define the color for each channels in the _Configuration_ tab, parameter: _Detection Channel_ > _$lt;Channel$gt;_ > _Color_
+- Define the color for each channels in the _Configuration_ tab, parameter: _Detection Channel_ > _&lt;Channel&gt;_ > _Color_
 - Choose the menu command _Misc > Default Hyperstack Type > Image5D_
 - Open images the same way as normal hyperstacks
 
@@ -38,7 +38,7 @@ To do so:
 ### Hyperstacks
 
 In the _Segmentation & Tracking Results_ panel of the _Data Browsing_ tab:
-Right-click on a position and choose _Open Hyperstack > $lt;Object Class$gt;_
+Right-click on a position and choose _Open Hyperstack > &lt;Object Class&gt;_
 
 ### Kymographs
 
