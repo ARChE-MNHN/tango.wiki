@@ -35,12 +35,18 @@ To do so:
   - Preset can be selected in the menu _Help > Shortcut Preset_.
   - A shortcut table can be displayed from the menu command _Help > Display Shortcut Table_.
 
-### Hyperstacks
+### Open Hyperstacks
 
 In the _Segmentation & Tracking Results_ panel of the _Data Browsing_ tab:
-Right-click on a position and choose _Open Hyperstack > &lt;Object Class&gt;_
+Right-click on a position and choose _Open Hyperstack_ and select the object class.
 
-### Kymographs
+This will display an image in which the channel associated to each object class is displayed. By default, the selected object class is displayed.
+
+Note that:
+- If the _Image 5D_ mode is activated, interactive hyperstacks are displayed with the Image5D plugin.
+- You can also display hyperstack of subsets of the image: unfold a position and right-click on a item (e.g. a Nucleus) and choose  _Open Hyperstack_ : this will display the same hyperstack within the bounds of the selected object.
+
+### Open Kymographs
 
 In BACMMAN Kymographs are images in which frames are displayed next to each other.
 This is the natural way of displaying mother machine data (which can be seen as _1D_ data).
@@ -53,6 +59,13 @@ To display kymograph, choose the command _Open Kymograph_ instead of _Open Hyper
 - To display all objects, select the interactive image you which to display objects on and use the shortcut _crtl + A_.
 - To display one or a subset of objects, select the rectangle (or freehand line) tool and click on the objects.
 - To display all tracks, select the interactive image you which to display objects on and use the shortcut _crtl + Q_.
-- To display a subset of tracks: press _S_ to swith to _track mode_, select the rectangle (or freehand line) tool and click on the objects.
+- To display a subset of tracks: press _S_ to switch to _track mode_, select the rectangle (or freehand line) tool and click on the objects.
+
+If one object is selected, its attributes (index, parent, next linked object etc...) and associated measurements are displayed on right-click.
 
 #### Display Selections
+
+Selections are subsets of an object class in a given dataset. See [this page](https://github.com/jeanollion/bacmman/wiki/Selections) for more details on how to create selections.
+
+One can display selections on interactive images.
+The displayed selection will not be interactive itself (they will not disappear when clicking on the image for instance).
