@@ -29,9 +29,11 @@ To do so:
 - Open images the same way as normal hyperstacks
 
 <p>
-<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/setChannelColor.png" height="400"/>
+<img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/setChannelColor.png" height="300"/>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/image5d.png" height="500"/>
 </p>
+
+Note that Image 5D stacks are not virtual thus take more time to load.
 
 ## Interactive Images
 
