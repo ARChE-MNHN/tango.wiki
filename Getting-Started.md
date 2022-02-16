@@ -16,7 +16,7 @@ Set the working directory where all data will be stored: right-click on working 
 
 ## Import template from Github
 
-From the menu: *Dataset* > *Create dataset from github*:
+From the menu: `Dataset > Create dataset from github`:
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/newDSGithub.png" height="500"/>
 </p>
@@ -71,29 +71,29 @@ We will import the processing pipeline from the configuration library. Open the 
 </p>
 
 From the configuration library, it is possible to import whole configuration template, but also only parts of it, either pre-processing or processing pipelines (in this tutorial we do not use pre-processing).
-- In the *Step* panel select *Processing*
+- In the `Step` panel select `Processing`
 - Select the remote configuration you want to import (in this case nucleoli)
 - Select the local object class you want to import the processing pipleline to
-- Click on *Copy to local*
+- Click on `Copy to local`
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibSet.png" height="500"/>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/nucleoliConfigLibCopy.png" height="500"/>
 </p>
 
-When closing the window you will be asked to save the configuration: select _Yes_.
+When closing the window you will be asked to save the configuration: select `Yes`.
 
 # Import Images and Run Processing
 
 ## Import Images
 
-To import images use the menu command _Run > Import/re-link image_
+To import images use the menu command `Run > Import/re-link image`
 <p>
 <img align="center" src="https://www.github.com/ARChE-MNHN/tango/wiki/resources/importImages.png" height="500"/>
 </p>
 
-For each imported position, one element will be displayed in the _Positions_ panel.
+For each imported position, one element will be displayed in the `Positions` panel.
 
-Note that BACMMAN support several file organizations (single file, one file per channel or one file per channel and per frame), this can be configured in the _Configuration tab_ under the parameter _Import Method_ (see the hint of this parameter for more details)
+Note that BACMMAN support several file organizations (single file, one file per channel or one file per channel and per frame), this can be configured in the `Configuration tab` under the parameter `Import Method` (see the hint of this parameter for more details)
 
 BACMMAN can also import images directly from a OMERO server. See [this page](https://github.com/jeanollion/bacmman/wiki/Omero) for more details.
 

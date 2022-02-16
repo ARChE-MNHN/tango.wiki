@@ -7,7 +7,7 @@ In order to visualize colocalization of two signals within the nucleus space, we
 The first step is to [create a Selection](https://github.com/jeanollion/bacmman/wiki/Selections) of the nuclei you want to extract colocalization data from.
 
 Then we will extract the data into a hdf5 file.
-To do so, right click in the _Tasks to execute_ panel of the _Dataset_ tab and choose _Add new dataset extraction task_
+To do so, right click in the `Tasks to execute` panel of the `Dataset` tab and choose `Add new dataset extraction task`
 
 ![](resources/extract_coloc1.png)
 
@@ -19,8 +19,8 @@ Set up the extraction task as follow:
 - Set the object class: Nucleus
 ![](resources/extract_coloc2.png)
 
-Click ok, the corresponding task will appear in the _Tasks to execute_ panel.
-Right-click and choose _Run All Tasks_
+Click ok, the corresponding task will appear in the `Tasks to execute` panel.
+Right-click and choose `Run All Tasks`
 
 ![](resources/extract_coloc3.png)
 
