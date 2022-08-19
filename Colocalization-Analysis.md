@@ -104,7 +104,7 @@ The shape (size in each dimension) is (2, 474490)
 
 To access the 3rd value of the 1st channel:
 ```python
-value = dataset[0, 3]
+value = dataset[0, 2]
 ```
 
 ## Display Colocalization graph
