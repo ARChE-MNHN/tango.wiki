@@ -99,7 +99,7 @@ dataset.shape # this command displays the size in each dimension
 
 
 The shape (size in each dimension) is (2, 474490)
-- the 1st dimension the second one corresponds to the selected channels
+- the 1st dimension corresponds to the different selected channels
 - the 2nd dimension corresponds to the different locations within the segmented nucleus space (pixels)
 
 To access the 3rd value of the 1st channel:
